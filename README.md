@@ -4,6 +4,7 @@
 # 演習7(cherry-pick)
 
 - コミット　main
+- コミット　cherry/rebase
 
 # テスト用の行
 ハンクだけaddするための長文
