@@ -1,6 +1,10 @@
 # ichiyasaGitSample
 『いちばんやさしいGit&GitHubの教本』のサンプルプロジェクト
 
+# 演習7(cherry-pick)
+
+
+
 # テスト用の行
 ハンクだけaddするための長文
 
